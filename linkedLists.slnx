@@ -1,1 +1,4 @@
-<Solution />
+<Solution>
+  <Project Path="LinkedList.Console/LinkedList.Console.csproj" />
+  <Project Path="SimpleList/SimpleList.csproj" />
+</Solution>
